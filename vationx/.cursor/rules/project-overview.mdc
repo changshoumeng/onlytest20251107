@@ -1,0 +1,13 @@
+---
+alwaysApply: true
+---
+# project overview
+
+vationx 是XX项目，其代码目录设计如下
+
+```
+vationx
+    vationx-backend
+    vationx-frontend
+    vationx-docs
+```

@@ -1,0 +1,13 @@
+---
+alwaysApply: true
+---
+# Frontend Technology Stack (vationx-frontend)
+
+- Framework: Vue 3.5.17 (Composition API)
+- Language: TypeScript ~5.8.3
+- Build: Vite ^7.0.4
+- State: Vuex ^4.1.0
+- Router: Vue Router ^4.2.4
+- UI: Element Plus ^2.9.9 + @element-plus/icons-vue ^2.3.1
+- Styles: Tailwind CSS ^3.4.17 + scoped CSS in SFCs; custom `src/style.css`
+- Utilities: axios ^1.9.0, uuid ^11.1.0 (currently unused)
